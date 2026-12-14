@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "automuteseasonbox",
+  "version": "${version}",
+  "name": "AutoMuteSeasonBox",
+  "description": "Клиентский мод-помощник модератора SeasonWorld (1.21.11): HUD-уведомление, бинд [K] и GUI «Варнинги на мут».",
+  "authors": [
+    "SeasonWorld Staff"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "ru.seasonworld.automute.AutoMuteClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
